@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "810193650172",
+    "firebase_url": "https://lab7-cb04e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "lab7-cb04e",
+    "storage_bucket": "lab7-cb04e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810193650172:android:d2d73282aca00646b8f279",
+        "android_client_info": {
+          "package_name": "com.example.lab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBrnOaq0WdFP_nG-ZDoSWZp0UF35GYl0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810193650172:android:314f5abde53c81edb8f279",
+        "android_client_info": {
+          "package_name": "com.example.myapplicationgiuaki"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBrnOaq0WdFP_nG-ZDoSWZp0UF35GYl0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
